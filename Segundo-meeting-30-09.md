@@ -1,0 +1,1 @@
+Charla sobre el mapa del sitio, repaso de la documentacion ieee830. Division de tareas del grupo. Aporte de mas ideas para la pagina de Citas.
