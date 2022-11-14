@@ -1,0 +1,1 @@
+Se agregaron detalles finales para la entrega del Sprint 2.
