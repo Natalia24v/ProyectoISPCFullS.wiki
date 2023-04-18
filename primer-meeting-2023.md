@@ -1,0 +1,1 @@
+definimos tareas, actualizamos documentación, revisamos repositorio, Definimos Scrum Master inicial
